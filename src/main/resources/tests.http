@@ -1,0 +1,12 @@
+### Crear un nuevo Clan
+POST http://localhost:8080/clan/create?name=Obsilion
+
+###
+
+### Crear un nuevo Jugador
+POST http://localhost:8080/player/create?name=Manuel
+
+###
+
+### Ejecutar la Transferencia del Jugador al Clan
+POST http://localhost:8080/player/transfer?playerId=6d66dc70-9c85-4b1d-bedc-56acea4ee739&clanId=d4be5fca-b837-4f54-9630-cee9b0ea296e
